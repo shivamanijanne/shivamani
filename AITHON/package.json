@@ -1,0 +1,15 @@
+{
+    "name": "intelligent-campus-info-system",
+    "version": "1.0.0",
+    "description": "AI-powered campus information system with chatbot",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "dependencies": {
+        "express": "^4.18.2"
+    },
+    "keywords": ["campus", "chatbot", "ai", "information-system"],
+    "author": "",
+    "license": "ISC"
+}
